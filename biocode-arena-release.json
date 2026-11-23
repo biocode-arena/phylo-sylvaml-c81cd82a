@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "c81cd82aafdcab4cf4df91c8fac95ddf9bd28b918377be0a6a11f1df1b4ea536",
+  "bench": "phylo",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.5.12",
+    "development_id": "20261119T121939730231_phylo_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "0f85c752a934a5713de38bd0936a9085f1e5f8e0c35ba0188e454d86423140dc",
+    "mode": "agent",
+    "model": "gemini-4-neon-xhigh",
+    "original_receipt_sha256": "0b411670d847a250a5e144265ec6fcfa89a8350e25e37f16a3d955f3a8241ddc",
+    "prompt_sha256": "609ba6067f188a8a5a2fb66e26419226be9c48598836a6a6c6243d4519cfae2a",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "SylvaML"
+}
